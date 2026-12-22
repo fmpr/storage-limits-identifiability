@@ -31,8 +31,9 @@ All runs used one BLAS thread per process (`OPENBLAS_NUM_THREADS=1`); the launch
 
 ## Reproducing the paper's numbers from the records
 
-The experiment records (724 MB in 1,722 files) are archived at RECORDS-DOI. Unpack them into a writable
-folder: `results/` at the repository root, or any folder named by `RHPLAN_RESULTS`. Every script reads its default
+The experiment records (724 MB in 1,485 files) are archived on Zenodo, https://doi.org/10.5281/zenodo.25525748
+(`records.tar.gz`, CC BY 4.0). `tar xzf records.tar.gz` at the repository root creates `results/`; to keep them
+elsewhere, move that folder to a writable location and name it in `RHPLAN_RESULTS`. Every script reads its default
 paths under that root, and several report scripts write their reports next to the records they read. The commands
 below name the root `$R`:
 
